@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Tatiana ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Georgia', serif;
+      color: #fff;
+      overflow: hidden;
+    }.card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px 35px;
+  border-radius: 20px;
+  max-width: 700px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  animation: fadeIn 2s ease;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.firma {
+  margin-top: 25px;
+  text-align: right;
+  font-style: italic;
+  font-size: 17px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Corazones */
+.heart {
+  position: absolute;
+  color: rgba(255,255,255,0.7);
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+  </style>
+</head>
+<body>  <div class="card">
+    <h1>Para Tatiana ❤️</h1><p>Desde que existes en mis días,<br>
+mi vida tomó otro rumbo,<br>
+como si mi corazón hubiera aprendido<br>
+tu nombre antes que el mío.</p>
+
+<p>Eres blanquita como los sueños tranquilos,<br>
+inteligente de esa forma que enamora,<br>
+y tan hermosa que a veces me quedo corto<br>
+cuando intento describirte con palabras.</p>
+
+<p>La verdad, no me gustas a medias,<br>
+me gusta absolutamente todo:<br>
+tu voz, tus ideas,<br>
+tu manera de pensar<br>
+y, supongo, también de actuar.<br>
+Y sin darte cuenta,<br>
+me has cambiado a mí.</p>
+
+<p>Si amar es pensar en alguien sin motivo,<br>
+sonreír sin explicación<br>
+y desear quedarme a tu lado,<br>
+entonces esto que siento<br>
+lleva tu nombre desde que te conocí.</p>
+
+<p>Y si algún día dudas de lo que te digo,<br>
+pregúntame…<br>
+ahí estará siempre la respuesta.</p>
+
+<div class="firma">
+  Para ti, Tatiana 💖<br>
+  — de parte de tu negrito
+</div>
+
+  </div>  <script>
+    function crearCorazon() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+      heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(crearCorazon, 400);
+  </script></body>
+</html>
